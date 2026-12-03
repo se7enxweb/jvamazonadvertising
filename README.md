@@ -17,3 +17,5 @@ To provide sponsored links and therefore start making money by advertising Amazo
 you need to subscribe to [Amazon affiliate program](https://affiliate-program.amazon.com/).
 
 [Amazon Product Advertising API documentation](http://docs.amazonwebservices.com/AWSECommerceService/latest/DG/).
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

@@ -1,8 +1,8 @@
 {
     "name": "lolautruche/jvamazonadvertising-ls",
-    "description": "JV Amazon Advertising allows you to query Amazon huge product catalog by using Amazon Product Advertising API",
+    "description": "JV Amazon Advertising allows you to query Amazon huge product catalog by using Amazon Product Advertising API Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
     "license": "GPL-2.0",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "Jerome Vieilledent",
@@ -13,6 +13,7 @@
         "ezsystems/ezpublish-legacy-installer": "~2.0"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "jvamazonadvertising"
     }
 }
